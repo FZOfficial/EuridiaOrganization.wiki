@@ -2,4 +2,4 @@
 
 ## Description
 
-Tales of Euridia is a Game Colalboration made on [Scratch](scratch.mit.edu).
+Tales of Euridia is a Game Collaboration made on [Scratch](scratch.mit.edu), made by the development team FZ.
