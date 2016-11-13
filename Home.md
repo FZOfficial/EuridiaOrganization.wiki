@@ -1,5 +1,5 @@
-### Welcome to the Tales of Euridia Wiki!
+## Welcome to the Tales of Euridia Wiki!
 
-## Description
+### Description
 
 Tales of Euridia is a Game Collaboration made on Scratch, made by the development team FZ.
